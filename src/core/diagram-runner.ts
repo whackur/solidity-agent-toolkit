@@ -130,7 +130,6 @@ function buildArguments(
     "--hideFunctions",
     "--hideConstants",
     "--hideDepFunctions",
-    "--clusterFolders",
     ...outputOptions,
     inputPath,
   ];

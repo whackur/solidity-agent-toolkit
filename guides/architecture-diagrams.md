@@ -12,7 +12,7 @@
 
 Load this guide, inspect the requested Solidity source root, then call `generate_diagram`. The tool reads files from the MCP server's filesystem; the path must be accessible to the server process, which may run in a different machine or container from the agent client.
 
-The default view is `overview`, which hides member details and clusters contracts by source folder while retaining the high-level contract relationships and source labels. For example:
+The default view is `overview`, which shows high-level contract relationships without member details, filenames, or folder groups. For example:
 
 ```json
 {

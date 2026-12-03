@@ -13,7 +13,7 @@ const GenerateDiagramSchema = z.object({
     .enum(["overview", "detailed", "storage"])
     .optional()
     .describe(
-      "overview (default): hide members and cluster folders | detailed: show class members | storage: show local storage layout; requires contractName",
+      "overview (default): show contract relationships without members or paths | detailed: show class members | storage: show local storage layout; requires contractName",
     ),
   format: z.enum(["svg", "png"]).optional().describe("Artifact format; defaults to svg"),
   outputPath: z
