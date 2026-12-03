@@ -122,9 +122,10 @@ function buildArguments(
   if (view === "storage") {
     return ["storage", "--contract", request.contractName!, ...outputOptions, inputPath];
   }
-  if (view === "detailed") return ["class", ...outputOptions, inputPath];
+  const classOptions = ["class", "--hideFilename"];
+  if (view === "detailed") return [...classOptions, ...outputOptions, inputPath];
   return [
-    "class",
+    ...classOptions,
     "--hideVariables",
     "--hideFunctions",
     "--hideConstants",

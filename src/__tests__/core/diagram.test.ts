@@ -63,6 +63,7 @@ describe("generateDiagram", () => {
 
     expect(result.success).toBe(true);
     if (!result.success || result.format !== "svg") throw new Error("Expected an SVG diagram");
+    expect(result.artifact).not.toContain(".sol");
     expect(result.view).toBe("overview");
     expect(result.inputPath).toBe(sourceDirectory);
     expect(result.artifact).toMatch(/<svg[\s>]/i);
@@ -78,6 +79,7 @@ describe("generateDiagram", () => {
     expect(result.success).toBe(true);
     if (!result.success || result.format !== "svg") throw new Error("Expected an SVG diagram");
     expect(result.view).toBe("detailed");
+    expect(result.artifact).not.toContain(".sol");
     expect(result.artifact).toContain("totalSupply");
     expect(result.artifact).toContain("mint");
     expect(await readdir(temporaryRoot)).toEqual([]);
